@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com/" />
+  <project name="mayuresh2543/device_xiaomi_stone" path="device/xiaomi/stone" remote="github" revision="17" />
+  <project name="mayuresh2543/vendor_xiaomi_stone" path="vendor/xiaomi/stone" remote="github" revision="17" />
+  <project name="mayuresh2543/kernel_xiaomi_stone_rebase" path="kernel/xiaomi/stone" remote="github" revision="17" />
+  <project name="masudparvez520/hardware_dolby" path="hardware/dolby" remote="github" revision="sony-A17" />
+  <project name="mayuresh-sources/packages_apps_DolbyUI" path="packages/apps/DolbyUI" remote="github" revision="a" />
+</manifest>
